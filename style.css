@@ -1,0 +1,113 @@
+.lg_styl{
+    margin-left: 5px;
+    font-family: fantasy;
+
+}
+.sp-div{
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    background: url('https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjtVTEfWfTGuCRIUWwrkoryhIhfCNl0Vqpcpfx0RYQML1z17rpMRdJ9iUmr0IW0xw4R0JfTX9Hes80a7Ins2vvxzGrwf0i3XZpsW9v6Gs7W3sShOx57NhS4yO5Q1a0WckRHK5gGoWEmOJ8/s1600/01.jpg') center/cover no-repeat fixed;
+    background-color: #000;
+}
+
+.search-area {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border-bottom: 1px solid black;
+    padding-bottom: 4px;
+    margin-top: 8px;
+}
+
+.search-link {
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    text-decoration: none;
+}
+
+.search-input {
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 1rem;
+    width: 160px;
+    padding: 2px 0;
+}
+
+.search-input::placeholder {
+    color: #888;
+}
+
+.space{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    padding-left: 0;
+    margin: 0;
+    list-style: none;
+}
+.left-col{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+}
+.pdd{
+    display: flex;
+    gap: 20px;
+    padding-right: 20px;
+}
+.fnt{
+    font-family: Arial, Helvetica, sans-serif;
+    color: black;
+    text-decoration: none;
+}
+.left{
+    display: block;
+    margin-left: 0;
+}
+
+
+.second-line {
+  color: #919496;
+  display: flex;
+  justify-content: center;
+  margin-top: 12px;
+}
+.second-line > div {
+  display: flex;
+  gap: 24px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.second-line-item {
+  color: black;
+  text-decoration: none;
+}
+
+/* Footer fixed to bottom */
+footer {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    background: rgba(255,255,255,0.0);
+}
+
+.second-line {
+    margin: 0;
+    padding: 12px 0 12px 0;
+}
